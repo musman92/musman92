@@ -138,30 +138,22 @@ I'm always excited to discuss new opportunities, collaborate on innovative proje
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=musman92&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=musman92&layout=compact&theme=radical)
-
----
-
 ## 🎯 Professional Journey
 
 ```
 2014 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2025
-  │                                          │
+  │                                         │
   │  DevOps Engineer → Software Engineer    │
   │  → Full Stack Lead → International      │
   │  Remote Teams (US, UK, NZ)              │
-  │                                          │
+  │                                         │
   └─ 11+ Years of Innovation & Growth ──────┘
 ```
 
 **Career Highlights**:
 - 🌍 Worked remotely with teams across **United States, United Kingdom, and New Zealand**
 - 🏢 Contributed to platforms serving **millions of users** (MobyMax, WikiTribune)
-- 💼 Built **6+ successful SaaS products** from concept to production
+- 💼 Built **50+ successful SaaS products** from concept to production
 - 👥 Led frontend teams and mentored junior developers
 - 🎓 Continuous learner with **6+ professional certifications**
 
