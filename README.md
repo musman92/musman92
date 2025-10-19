@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Muhammad Usman Nadeem
+#  Hi, I'm Muhammad Usman Nadeem
 
-## 🚀 Full Stack Software Engineer | 11+ Years Building Scalable Solutions
+##  Full Stack Software Engineer | 11+ Years Building Scalable Solutions
 
 I'm a passionate full-stack developer specializing in architecting and delivering **enterprise-grade SaaS platforms**, **B2B e-commerce solutions**, and **high-performance web applications**. With over a decade of experience, I transform complex business requirements into elegant, scalable code that drives real-world impact.
 
@@ -12,61 +12,61 @@ I'm a passionate full-stack developer specializing in architecting and deliverin
 
 ---
 
-## 💼 What I'm Working On
+##  What I'm Working On
 
-- 🎓 **Educational Technology**: Recently contributed to **MobyMax**, a large-scale educational platform serving thousands of students, implementing features that enhance learning experiences
-- 🏨 **Hotel Management SaaS**: Built **Frontdesk.pk**, a comprehensive hotel operations platform managing bookings, POS, and reporting
-- 💡 **SaaS Innovation**: Continuously developing and refining cloud-based solutions that solve real business challenges
-- 📚 **Knowledge Expansion**: Completed certifications in **Generative AI** and **Python** to stay ahead of emerging technologies
-
----
-
-## 🌱 Currently Exploring
-
-- 🤖 **AI Integration**: Exploring ways to incorporate generative AI into full-stack applications
-- ⚡ **Performance Optimization**: Deep diving into advanced React patterns and Next.js optimization techniques
-- 🔧 **Microservices Architecture**: Expanding expertise in distributed systems and serverless technologies
-- 🎨 **Modern UI/UX**: Mastering the latest in responsive design with Tailwind CSS and Material UI
+-  **Educational Technology**: Recently contributed to **MobyMax**, a large-scale educational platform serving thousands of students, implementing features that enhance learning experiences
+-  **Hotel Management SaaS**: Built **Frontdesk.pk**, a comprehensive hotel operations platform managing bookings, POS, and reporting
+-  **SaaS Innovation**: Continuously developing and refining cloud-based solutions that solve real business challenges
+-  **Knowledge Expansion**: Completed certifications in **Generative AI** and **Python** to stay ahead of emerging technologies
 
 ---
 
-## 🤝 Open to Collaboration On
+##  Currently Exploring
 
-- 🚀 **SaaS Product Development**: From MVP to production-ready platforms
-- 🛒 **E-commerce Solutions**: Complex B2B/B2C marketplaces and payment integrations
-- 💼 **Enterprise Applications**: Scalable systems for business operations and management
-- 🌟 **Open Source Projects**: Contributing to meaningful projects that make a difference
-- 📱 **Full-Stack Challenges**: Anything involving React, Node.js, Laravel, or Vue.js ecosystems
-
-💬 **Interested in working together?** Let's connect and build something amazing!
+-  **AI Integration**: Exploring ways to incorporate generative AI into full-stack applications
+-  **Performance Optimization**: Deep diving into advanced React patterns and Next.js optimization techniques
+-  **Microservices Architecture**: Expanding expertise in distributed systems and serverless technologies
+-  **Modern UI/UX**: Mastering the latest in responsive design with Tailwind CSS and Material UI
 
 ---
 
-## 💬 Ask Me About
+##  Open to Collaboration On
 
-- 🏗️ **Full-Stack Architecture**: Designing scalable systems from database to deployment
-- ⚛️ **React Ecosystem**: Next.js, TypeScript, state management, and performance optimization
-- 🔄 **Vue.js Development**: SPAs, Nuxt.js, and reactive component design
-- 🐘 **Backend Engineering**: Laravel, Node.js, RESTful APIs, and database design
-- 💳 **Payment Integration**: Stripe implementation and secure transaction handling
-- 🧪 **Testing Strategies**: Jest, PHPUnit, and maintaining high code quality
-- 🚀 **SaaS Best Practices**: Multi-tenancy, subscription models, and scalability
-- 📊 **Project Leadership**: Team coordination, code reviews, and agile workflows
+-  **SaaS Product Development**: From MVP to production-ready platforms
+-  **E-commerce Solutions**: Complex B2B/B2C marketplaces and payment integrations
+-  **Enterprise Applications**: Scalable systems for business operations and management
+-  **Open Source Projects**: Contributing to meaningful projects that make a difference
+-  **Full-Stack Challenges**: Anything involving React, Node.js, Laravel, or Vue.js ecosystems
+
+ **Interested in working together?** Let's connect and build something amazing!
 
 ---
 
-## 🌐 Let's Connect
+##  Ask Me About
+
+-  **Full-Stack Architecture**: Designing scalable systems from database to deployment
+-  **React Ecosystem**: Next.js, TypeScript, state management, and performance optimization
+-  **Vue.js Development**: SPAs, Nuxt.js, and reactive component design
+-  **Backend Engineering**: Laravel, Node.js, RESTful APIs, and database design
+-  **Payment Integration**: Stripe implementation and secure transaction handling
+-  **Testing Strategies**: Jest, PHPUnit, and maintaining high code quality
+-  **SaaS Best Practices**: Multi-tenancy, subscription models, and scalability
+-  **Project Leadership**: Team coordination, code reviews, and agile workflows
+
+---
+
+##  Let's Connect
 
 I'm always excited to discuss new opportunities, collaborate on innovative projects, or simply chat about technology!
 
-- 📧 **Email**: [musmannadeem92@gmail.com](mailto:musmannadeem92@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/musman92](https://www.linkedin.com/in/musman92)
-- 🌐 **Portfolio**: [usmannadeem.com](https://usmannadeem.com)
-- 📱 **WhatsApp**: +92 306 5918097
+-  **Email**: [musmannadeem92@gmail.com](mailto:musmannadeem92@gmail.com)
+-  **LinkedIn**: [linkedin.com/in/musman92](https://www.linkedin.com/in/musman92)
+-  **Portfolio**: [usmannadeem.com](https://usmannadeem.com)
+-  **WhatsApp**: +92 306 5918097
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Frontend Excellence
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -98,39 +98,39 @@ I'm always excited to discuss new opportunities, collaborate on innovative proje
 
 ---
 
-## 🌟 Highlight Projects
+##  Highlight Projects
 
-### 🏨 [Frontdesk.pk](https://frontdesk.pk) - Hotel Management SaaS
+###  [Frontdesk.pk](https://frontdesk.pk) - Hotel Management SaaS
 **Solo Full-Stack Development** | Angular 13, Bootstrap, Complete Backend
 - Comprehensive hotel operations platform managing bookings, check-ins/outs, POS, and reporting
 - Built from ground up as a complete SaaS solution for hotel industry
 - **Tech Stack**: Angular 13, Bootstrap, MySQL, RESTful APIs
 
-### 💼 [Planolitix](https://planolitix.com) - Financial Advisory Platform
+###  [Planolitix](https://planolitix.com) - Financial Advisory Platform
 **Full-Stack Lead** | Laravel, Vue.js SPA, Stripe Integration
 - SaaS platform empowering financial advisors to manage client portfolios and investment strategies
 - Integrated secure payment processing and subscription management
 - **Tech Stack**: Laravel, Vue.js, Tailwind CSS, Stripe, MySQL
 
-### 🛒 [Orangeshine.com](http://orangeshine.com) - B2B E-Commerce
+###  [Orangeshine.com](http://orangeshine.com) - B2B E-Commerce
 **Key Frontend Developer** | Next.js, Complex Module Development
 - Enterprise B2B e-commerce platform with advanced cart and checkout functionality
 - Developed critical user-facing modules including home page and transaction flows
 - **Tech Stack**: Next.js, React, TypeScript, Material UI
 
-### 📅 [Datentime.io](https://datentime.io) - Scheduling & Appointment System
+###  [Datentime.io](https://datentime.io) - Scheduling & Appointment System
 **Full-Stack Architect** | Laravel, Vue.js SPA
 - Comprehensive SaaS for managing services, clients, staff, and online bookings
 - Seamless Stripe integration for payment processing
 - **Tech Stack**: Laravel, Vue.js, Bootstrap, Stripe, MySQL
 
-### 🏪 [WorkMate POS](https://workmatepos.com) - Point of Sale System
+###  [WorkMate POS](https://workmatepos.com) - Point of Sale System
 **Full-Stack Developer** | Laravel, Vue.js
 - SaaS-based POS system with online store capabilities for SMBs
 - Streamlined sales transactions and inventory management
 - **Tech Stack**: Laravel, Vue.js, MySQL
 
-### 💅 Beauty Point - Beauty Service Marketplace
+###  Beauty Point - Beauty Service Marketplace
 **Founder & Lead Developer** | Laravel, Vue.js, Nuxt.js
 - Pakistan's first beauty service marketplace connecting providers with customers
 - Pioneering platform revolutionizing the beauty industry
@@ -138,7 +138,7 @@ I'm always excited to discuss new opportunities, collaborate on innovative proje
 
 ---
 
-## 🎯 Professional Journey
+##  Professional Journey
 
 ```
 2014 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2025
@@ -151,15 +151,15 @@ I'm always excited to discuss new opportunities, collaborate on innovative proje
 ```
 
 **Career Highlights**:
-- 🌍 Worked remotely with teams across **United States, United Kingdom, and New Zealand**
-- 🏢 Contributed to platforms serving **millions of users** (MobyMax, WikiTribune)
-- 💼 Built **50+ successful SaaS products** from concept to production
-- 👥 Led frontend teams and mentored junior developers
-- 🎓 Continuous learner with **6+ professional certifications**
+-  Worked remotely with teams across **United States, United Kingdom, and New Zealand**
+-  Contributed to platforms serving **millions of users** (MobyMax, WikiTribune)
+-  Built **50+ successful SaaS products** from concept to production
+-  Led frontend teams and mentored junior developers
+-  Continuous learner with **6+ professional certifications**
 
 ---
 
-## 🎓 Education & Certifications
+##  Education & Certifications
 
 **Bachelor of Computer Science** - COMSATS Institute of Information and Technology (2010-2014)
 
@@ -171,7 +171,7 @@ I'm always excited to discuss new opportunities, collaborate on innovative proje
 
 ---
 
-## 💡 My Development Philosophy
+##  My Development Philosophy
 
 ```javascript
 const myApproach = {
@@ -186,7 +186,7 @@ const myApproach = {
 
 ---
 
-## 🤝 Why Work With Me?
+##  Why Work With Me?
 
 ✅ **Proven Track Record**: 11+ years delivering production-ready applications  
 ✅ **Full-Stack Expertise**: Comfortable anywhere in the stack  
@@ -197,9 +197,9 @@ const myApproach = {
 
 ---
 
-⭐ **If you find my work interesting, consider starring some repositories!**
+ **If you find my work interesting, consider starring some repositories!**
 
-📫 **Ready to discuss your project?** Drop me an email or connect on LinkedIn!
+ **Ready to discuss your project?** Drop me an email or connect on LinkedIn!
 
 ---
 
